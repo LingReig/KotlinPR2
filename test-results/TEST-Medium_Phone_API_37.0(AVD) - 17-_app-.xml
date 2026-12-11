@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="3" failures="0" errors="0" skipped="0" time="14.123" timestamp="2026-11-08T17:17:29" hostname="localhost">
+  <testsuite name="com.example.module2tasks.WaterTrackerTest" tests="3" failures="0" errors="0" skipped="0" time="13.331" timestamp="2026-11-08T17:17:29" hostname="localhost">
+    <properties>
+      <property name="device" value="Medium_Phone_API_37.0(AVD) - 17" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="streakTextResetsAfterShortDay" classname="com.example.module2tasks.WaterTrackerTest" time="5.793" />
+    <testcase name="addWaterButtonIncreasesCounter" classname="com.example.module2tasks.WaterTrackerTest" time="3.944" />
+    <testcase name="finishDayResetsWaterAndAdvancesStreakAtThreshold" classname="com.example.module2tasks.WaterTrackerTest" time="3.594" />
+  </testsuite>
+</testsuites>
